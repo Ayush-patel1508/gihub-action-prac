@@ -1,7 +1,7 @@
 # This is for python 
 # flask app code 
 from flask import Flask, render_template
-app = flask(__name__)
+app = Flask(__name__)
 
 
 @app.route('/')
