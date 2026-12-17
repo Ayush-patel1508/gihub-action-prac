@@ -1,5 +1,5 @@
 # This is for python 
-# flask app code for devops linter 
+# flask app code for devops linter and github actions
 from flask import Flask, render_template
 app = Flask(__name__)
 
