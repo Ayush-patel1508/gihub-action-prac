@@ -8,6 +8,9 @@ app = Flask(__name__)
 def hello_world():
     return render_template('index.html')
 
+if then: 
+    go 
+
 
 @app.route('/health')
 def health():
